@@ -1,0 +1,28 @@
+# Local secrets and environment files. Keep example templates in Git.
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Local databases and test artifacts
+*.db
+*.sqlite
+*.sqlite3
+.coverage
+htmlcov/
+
+# Node.js and frontend build output
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Operating-system files
+.DS_Store
+Thumbs.db
